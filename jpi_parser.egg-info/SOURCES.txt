@@ -1,0 +1,10 @@
+README.md
+pyproject.toml
+jpi_parser/__init__.py
+jpi_parser/cli.py
+jpi_parser/parser.py
+jpi_parser.egg-info/PKG-INFO
+jpi_parser.egg-info/SOURCES.txt
+jpi_parser.egg-info/dependency_links.txt
+jpi_parser.egg-info/entry_points.txt
+jpi_parser.egg-info/top_level.txt

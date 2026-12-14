@@ -1,0 +1,2 @@
+[console_scripts]
+jpi-parse = jpi_parser.cli:main
